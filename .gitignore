@@ -1,0 +1,35 @@
+# Node dependencies
+node_modules/
+package-lock.json
+npm-debug.log
+yarn-error.log
+
+# Build outputs
+dist/
+tmp/
+out-tsc/
+coverage/
+
+# Environment files
+src/environments/environment*.ts
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+
+# Angular cache
+.angular/
+
+# VS Code workspace
+*.code-workspace

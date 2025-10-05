@@ -1,0 +1,55 @@
+<div class="agregar-profesional">
+    <app-card [content]="myTemplate" [padding]="'20px'" [margin]="'0px 0px 20px 0px'">
+        <ng-template #myTemplate>
+            <div class="titulo">
+                <h3>Nuevo Perfil Profesional</h3>
+                <div class="botones">
+                    <app-button label="Cancelar" (clicked)="atras()"></app-button>
+                    <app-button label="Guardar" (clicked)="guardar()"></app-button>
+                </div>
+            </div>
+        </ng-template>
+    </app-card>
+    <form [formGroup]="form">
+        <app-card [content]="myTemplate2" [padding]="'20px'" [margin]="'0px 0px 20px 0px'">
+            <ng-template #myTemplate2>
+                <div class="titulo">
+                    <h4>Datos basicos</h4>
+                </div>
+                <div class="data">
+                    <div class="data-1">
+                        <app-input label="Nombres" [minWidth]="'220px'" [control]="form.get('nombre')"></app-input>
+                        <app-input label="Apellidos" [minWidth]="'220px'" [control]="form.get('apellido')"></app-input>
+                        <app-calendar label="Fecha de nacimiento" [minWidth]="'220px'" [control]="form.get('fechaNacimiento')"></app-calendar>
+                    </div>
+                    <div class="data-2">
+                        <app-input label="Nacionalidad" [minWidth]="'220px'" [control]="form.get('nacionalidad')"></app-input>
+                        <app-input label="Tipo de documento" [minWidth]="'220px'" [control]="form.get('tipoDocumento')"></app-input>
+                        <app-input label="Numero de documento" [minWidth]="'220px'" [control]="form.get('numeroDocumento')"></app-input>
+                    </div>
+                </div>
+            </ng-template>
+        </app-card>
+
+        <app-card [content]="myTemplate3" [padding]="'20px'">
+            <ng-template #myTemplate3>
+                <div class="titulo">
+                    <h4>Informacion de contacto</h4>
+                </div>
+                <div class="data">
+                    <div class="data-1">
+                        <app-input label="Correo electronico" [minWidth]="'220px'" [control]="form.get('correo')"></app-input>
+                        <app-input label="Telefono 1" [minWidth]="'220px'" [control]="form.get('telefono')"></app-input>
+                        <app-input label="Telefono 2" [minWidth]="'220px'" [control]="form.get('telefono2')"></app-input>
+                    </div>
+                    <div class="data-2">
+                        <app-input label="Ciudad" [minWidth]="'220px'" [control]="form.get('ciudad')"></app-input>
+                        <app-input label="Distrito" [minWidth]="'220px'" [control]="form.get('distrito')"></app-input>
+                        <app-input label="Direccion" [minWidth]="'220px'" [control]="form.get('direccion')"></app-input>
+                    </div>
+                </div>
+            </ng-template>
+        </app-card>
+    </form>
+</div>
+

@@ -1,0 +1,9 @@
+<div class="profesion">
+    <div class="titulo3">
+        Lista de Perfiles
+        <app-button label="Agregar" (clicked)="agregar()"></app-button>
+    </div>
+    <div class="tabla">
+        <app-table [data]="data" (borrar)="borrar($event)" (editar)="editar($event)"></app-table>
+    </div>
+</div>
